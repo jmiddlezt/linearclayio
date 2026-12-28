@@ -61,4 +61,34 @@ void find_majority_element_boyer_moore() {
     (void)majority;
 }
 
+void parse_binary_text() {
+    std::string bits = "1101 0110";
+    unsigned int value = 0;
+    int valid_bits = 0;
+    for (char c : bits) {
+        if (c != '0' && c != '1') continue;
+        value = value * 2u + static_cast<unsigned int>(c - '0');
+        ++valid_bits;
+    }
+    (void)value;
+    (void)valid_bits;
+}
+
+void floor_ceil_sorted_lookup() {
+    std::vector<int> sorted = {5, 10, 15, 20, 25, 30};
+    int queries[4] = {3, 15, 22, 40};
+    int floor_sum = 0, ceil_sum = 0;
+    for (int q : queries) {
+        int floor_v = -1, ceil_v = -1;
+        for (int s : sorted) {
+            if (s <= q) floor_v = s;
+            if (s >= q && ceil_v < 0) ceil_v = s;
+        }
+        if (floor_v >= 0) floor_sum += floor_v;
+        if (ceil_v >= 0) ceil_sum += ceil_v;
+    }
+    (void)floor_sum;
+    (void)ceil_sum;
+}
+
 }

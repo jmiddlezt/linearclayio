@@ -9,6 +9,8 @@ int main() {
     vivid_maple::compute_hofstadter_conway();
     vivid_maple::encode_base64_url_variant();
     vivid_maple::find_majority_element_boyer_moore();
+    vivid_maple::parse_binary_text();
+    vivid_maple::floor_ceil_sorted_lookup();
     placid_haven();
     noble_willow();
     return brisk_fjord();

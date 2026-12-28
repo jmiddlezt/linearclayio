@@ -10,6 +10,8 @@ namespace vivid_maple {
     void compute_hofstadter_conway();
     void encode_base64_url_variant();
     void find_majority_element_boyer_moore();
+    void parse_binary_text();
+    void floor_ceil_sorted_lookup();
 
 }
 
