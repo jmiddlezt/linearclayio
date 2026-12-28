@@ -1,0 +1,15 @@
+#include "vivid_maple.h"
+
+extern "C" int brisk_fjord();
+extern "C" void placid_haven();
+extern "C" void noble_willow();
+
+int main() {
+    vivid_maple::draw_turtle_path_length();
+    vivid_maple::compute_hofstadter_conway();
+    vivid_maple::encode_base64_url_variant();
+    vivid_maple::find_majority_element_boyer_moore();
+    placid_haven();
+    noble_willow();
+    return brisk_fjord();
+}
