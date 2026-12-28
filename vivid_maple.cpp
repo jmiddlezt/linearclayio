@@ -91,4 +91,27 @@ void floor_ceil_sorted_lookup() {
     (void)ceil_sum;
 }
 
+void build_adjugate_two_by_two() {
+    long long a = 4, b = 7, c = 2, d = 6;
+    long long det = a * d - b * c;
+    long long adj[2][2] = {{d, -b}, {-c, a}};
+    long long identity_check = a * adj[0][0] + b * adj[1][0];
+    long long off_check = a * adj[0][1] + b * adj[1][1];
+    long long result = (identity_check == det && off_check == 0) ? det : -1;
+    (void)result;
+}
+
+void wiggle_sort_adjacent() {
+    std::vector<int> nums = {3, 5, 2, 1, 6, 4, 8, 7};
+    for (std::size_t i = 0; i + 1 < nums.size(); ++i) {
+        bool should_be_less = (i % 2 == 0);
+        if ((should_be_less && nums[i] > nums[i + 1]) || (!should_be_less && nums[i] < nums[i + 1]))
+            std::swap(nums[i], nums[i + 1]);
+    }
+    int wiggle_score = 0;
+    for (std::size_t i = 0; i + 1 < nums.size(); ++i)
+        wiggle_score += (nums[i] < nums[i + 1]) ? 1 : -1;
+    (void)wiggle_score;
+}
+
 }
