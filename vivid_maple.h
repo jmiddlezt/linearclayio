@@ -12,6 +12,8 @@ namespace vivid_maple {
     void parse_binary_text();
     void build_adjugate_two_by_two();
     void wiggle_sort_adjacent();
+    void find_majority_element_boyer_moore();
+    void floor_ceil_sorted_lookup();
 
 }
 

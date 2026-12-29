@@ -11,6 +11,8 @@ int main() {
     vivid_maple::parse_binary_text();
     vivid_maple::build_adjugate_two_by_two();
     vivid_maple::wiggle_sort_adjacent();
+    vivid_maple::find_majority_element_boyer_moore();
+    vivid_maple::floor_ceil_sorted_lookup();
     placid_haven();
     noble_willow();
     return brisk_fjord();
