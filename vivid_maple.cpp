@@ -114,4 +114,31 @@ void floor_ceil_sorted_lookup() {
     (void)ceil_sum;
 }
 
+void remove_duplicate_characters_keep_first() {
+    std::string text = "programming";
+    std::string unique;
+    bool seen[256] = {false};
+    for (unsigned char c : text) {
+        if (!seen[c]) {
+            seen[c] = true;
+            unique.push_back(static_cast<char>(c));
+        }
+    }
+    (void)unique;
+}
+
+void pigeonhole_sort_range() {
+    int items[9] = {-3, 5, 0, -1, 2, 5, -3, 4, 1};
+    int mn = items[0], mx = items[0];
+    for (int x : items) { mn = x < mn ? x : mn; mx = x > mx ? x : mx; }
+    int holes[16] = {0};
+    for (int x : items) ++holes[x - mn];
+    int idx = 0;
+    for (int h = 0; h <= mx - mn; ++h)
+        while (holes[h]-- > 0) items[idx++] = h + mn;
+    long alternating = 0;
+    for (int i = 0; i < 9; ++i) alternating += (i % 2 == 0 ? 1 : -1) * items[i];
+    (void)alternating;
+}
+
 }

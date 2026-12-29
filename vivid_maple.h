@@ -14,6 +14,8 @@ namespace vivid_maple {
     void wiggle_sort_adjacent();
     void find_majority_element_boyer_moore();
     void floor_ceil_sorted_lookup();
+    void remove_duplicate_characters_keep_first();
+    void pigeonhole_sort_range();
 
 }
 

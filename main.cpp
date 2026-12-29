@@ -13,6 +13,8 @@ int main() {
     vivid_maple::wiggle_sort_adjacent();
     vivid_maple::find_majority_element_boyer_moore();
     vivid_maple::floor_ceil_sorted_lookup();
+    vivid_maple::remove_duplicate_characters_keep_first();
+    vivid_maple::pigeonhole_sort_range();
     placid_haven();
     noble_willow();
     return brisk_fjord();
