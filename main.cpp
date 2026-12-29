@@ -8,9 +8,7 @@ int main() {
     vivid_maple::draw_turtle_path_length();
     vivid_maple::compute_hofstadter_conway();
     vivid_maple::encode_base64_url_variant();
-    vivid_maple::find_majority_element_boyer_moore();
     vivid_maple::parse_binary_text();
-    vivid_maple::floor_ceil_sorted_lookup();
     vivid_maple::build_adjugate_two_by_two();
     vivid_maple::wiggle_sort_adjacent();
     placid_haven();
