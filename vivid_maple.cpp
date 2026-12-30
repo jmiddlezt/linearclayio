@@ -128,4 +128,26 @@ void pigeonhole_sort_range() {
     (void)alternating;
 }
 
+void remove_duplicate_characters_keep_first() {
+    std::string text = "programming";
+    std::string unique;
+    bool seen[256] = {false};
+    for (unsigned char c : text) {
+        if (!seen[c]) {
+            seen[c] = true;
+            unique.push_back(static_cast<char>(c));
+        }
+    }
+    (void)unique;
+}
+
+void detect_automorphic_number() {
+    long long n = 90625;
+    long long square = n * n;
+    long long modulus = 1;
+    for (long long t = n; t > 0; t /= 10) modulus *= 10;
+    bool automorphic = (square % modulus == n);
+    (void)automorphic;
+}
+
 }
