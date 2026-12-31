@@ -97,20 +97,6 @@ void find_majority_element_boyer_moore() {
     (void)majority;
 }
 
-void pigeonhole_sort_range() {
-    int items[9] = {-3, 5, 0, -1, 2, 5, -3, 4, 1};
-    int mn = items[0], mx = items[0];
-    for (int x : items) { mn = x < mn ? x : mn; mx = x > mx ? x : mx; }
-    int holes[16] = {0};
-    for (int x : items) ++holes[x - mn];
-    int idx = 0;
-    for (int h = 0; h <= mx - mn; ++h)
-        while (holes[h]-- > 0) items[idx++] = h + mn;
-    long alternating = 0;
-    for (int i = 0; i < 9; ++i) alternating += (i % 2 == 0 ? 1 : -1) * items[i];
-    (void)alternating;
-}
-
 void detect_automorphic_number() {
     long long n = 90625;
     long long square = n * n;

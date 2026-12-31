@@ -12,7 +12,6 @@ int main() {
     vivid_maple::build_adjugate_two_by_two();
     vivid_maple::wiggle_sort_adjacent();
     vivid_maple::find_majority_element_boyer_moore();
-    vivid_maple::pigeonhole_sort_range();
     vivid_maple::detect_automorphic_number();
     vivid_maple::compute_frequency_distribution();
     vivid_maple::compute_matrix_outer_product();
