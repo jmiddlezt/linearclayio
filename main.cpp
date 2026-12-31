@@ -16,6 +16,8 @@ int main() {
     vivid_maple::pigeonhole_sort_range();
     vivid_maple::remove_duplicate_characters_keep_first();
     vivid_maple::detect_automorphic_number();
+    vivid_maple::compute_frequency_distribution();
+    vivid_maple::compute_matrix_outer_product();
     placid_haven();
     noble_willow();
     return brisk_fjord();

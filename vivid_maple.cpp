@@ -150,4 +150,35 @@ void detect_automorphic_number() {
     (void)automorphic;
 }
 
+void compute_frequency_distribution() {
+    std::string text = "mississippi river";
+    std::vector<int> counts(26, 0);
+    for (char c : text) {
+        if (c >= 'a' && c <= 'z') ++counts[static_cast<std::size_t>(c - 'a')];
+    }
+    int distinct = 0;
+    char most_common = 'a';
+    for (int i = 0; i < 26; ++i) {
+        if (counts[static_cast<std::size_t>(i)] > 0) ++distinct;
+        if (counts[static_cast<std::size_t>(i)] > counts[static_cast<std::size_t>(most_common - 'a')]) most_common = static_cast<char>('a' + i);
+    }
+    (void)distinct;
+    (void)most_common;
+}
+
+void compute_matrix_outer_product() {
+    std::vector<long long> u = {1, 2, 3, 4};
+    std::vector<long long> v = {5, -1, 2};
+    long long trace_like = 0;
+    long long total = 0;
+    for (std::size_t i = 0; i < u.size(); ++i)
+        for (std::size_t j = 0; j < v.size(); ++j) {
+            long long entry = u[i] * v[j];
+            total += entry;
+            if (i == j) trace_like += entry;
+        }
+    long long result = total * 1000 + trace_like;
+    (void)result;
+}
+
 }
