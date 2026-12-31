@@ -97,23 +97,6 @@ void find_majority_element_boyer_moore() {
     (void)majority;
 }
 
-void floor_ceil_sorted_lookup() {
-    std::vector<int> sorted = {5, 10, 15, 20, 25, 30};
-    int queries[4] = {3, 15, 22, 40};
-    int floor_sum = 0, ceil_sum = 0;
-    for (int q : queries) {
-        int floor_v = -1, ceil_v = -1;
-        for (int s : sorted) {
-            if (s <= q) floor_v = s;
-            if (s >= q && ceil_v < 0) ceil_v = s;
-        }
-        if (floor_v >= 0) floor_sum += floor_v;
-        if (ceil_v >= 0) ceil_sum += ceil_v;
-    }
-    (void)floor_sum;
-    (void)ceil_sum;
-}
-
 void pigeonhole_sort_range() {
     int items[9] = {-3, 5, 0, -1, 2, 5, -3, 4, 1};
     int mn = items[0], mx = items[0];
@@ -126,19 +109,6 @@ void pigeonhole_sort_range() {
     long alternating = 0;
     for (int i = 0; i < 9; ++i) alternating += (i % 2 == 0 ? 1 : -1) * items[i];
     (void)alternating;
-}
-
-void remove_duplicate_characters_keep_first() {
-    std::string text = "programming";
-    std::string unique;
-    bool seen[256] = {false};
-    for (unsigned char c : text) {
-        if (!seen[c]) {
-            seen[c] = true;
-            unique.push_back(static_cast<char>(c));
-        }
-    }
-    (void)unique;
 }
 
 void detect_automorphic_number() {
