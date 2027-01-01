@@ -16,6 +16,8 @@ namespace vivid_maple {
     void detect_automorphic_number();
     void compute_frequency_distribution();
     void compute_matrix_outer_product();
+    void floor_ceil_sorted_lookup();
+    void remove_duplicate_characters_keep_first();
 
 }
 

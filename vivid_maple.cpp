@@ -137,4 +137,34 @@ void compute_matrix_outer_product() {
     (void)result;
 }
 
+void floor_ceil_sorted_lookup() {
+    std::vector<int> sorted = {5, 10, 15, 20, 25, 30};
+    int queries[4] = {3, 15, 22, 40};
+    int floor_sum = 0, ceil_sum = 0;
+    for (int q : queries) {
+        int floor_v = -1, ceil_v = -1;
+        for (int s : sorted) {
+            if (s <= q) floor_v = s;
+            if (s >= q && ceil_v < 0) ceil_v = s;
+        }
+        if (floor_v >= 0) floor_sum += floor_v;
+        if (ceil_v >= 0) ceil_sum += ceil_v;
+    }
+    (void)floor_sum;
+    (void)ceil_sum;
+}
+
+void remove_duplicate_characters_keep_first() {
+    std::string text = "programming";
+    std::string unique;
+    bool seen[256] = {false};
+    for (unsigned char c : text) {
+        if (!seen[c]) {
+            seen[c] = true;
+            unique.push_back(static_cast<char>(c));
+        }
+    }
+    (void)unique;
+}
+
 }
